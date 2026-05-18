@@ -90,6 +90,9 @@ Test cases ([`test_initialize.rs`](programs/escrow/tests/test_initialize.rs)):
 - `test_refund` — maker reclaims tokens, escrow + vault closed.
 - `test_take` — taker fulfills trade, both parties receive correct tokens, escrow + vault closed.
 
+<img width="926" height="226" alt="Screenshot 2026-05-18 at 8 26 45 PM" src="https://github.com/user-attachments/assets/887d863b-1a32-4b18-baae-72815b46ebc4" />
+
+
 ## Deploy
 
 Local validator:
